@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "individual-gui-scale",
+	"version": "${version}",
+	"name": "Individual GUI Scale",
+	"description": "Set an independent GUI scale for the crosshair, hotbar, inventory, and every container screen.",
+	"icon": "assets/individual-gui-scale/icon.png",
+	"authors": [
+		"snugg"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.guiscale.individual.IndividualGuiScaleMod"
+		],
+		"modmenu": [
+			"com.guiscale.individual.config.ModConfigScreenFactory"
+		]
+	},
+	"mixins": [
+		"individual-gui-scale.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": "*",
+		"modmenu": "*"
+	}
+}
