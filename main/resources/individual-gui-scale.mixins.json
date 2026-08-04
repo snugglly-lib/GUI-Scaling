@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.guiscale.individual.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"EntityPreviewScaleMixin",
+		"MouseScaleMixin",
+		"ScreenRenderScaleMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
